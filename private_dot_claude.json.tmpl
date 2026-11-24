@@ -12,6 +12,10 @@
       "headers": {
         "CONTEXT7_API_KEY": "{{ onepasswordRead (printf "op://%s/context7/credential" (ternary "Employee" "Private" .workDevice)) }}"
       }
+    },
+    "buildkite": {
+      "type": "http",
+      "url": "https://mcp.buildkite.com/mcp/readonly"
     }
   },
   "theme": "light"
